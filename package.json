@@ -1,0 +1,12 @@
+{
+  "name": "dien-lanh-ngoc-thach",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "serve . -p 3000",
+    "build": "mkdir -p dist && cp index.html dist/ || true",
+    "start": "serve dist -p $PORT"
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
